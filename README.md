@@ -39,3 +39,10 @@ between key variables before any modeling.
 - Advanced EDA (pairplots, grouped analysis)
 - Feature engineering
 - Predictive modeling
+
+## 🔬 Day 19 — Advanced EDA Extensions
+- Pairwise relationship analysis
+- Correlation heatmap
+- Grouped salary statistics by department and education
+- Segmented visualizations using hue
+- Deeper insight generation for feature selection
